@@ -1,0 +1,9 @@
+flask
+flask-cors
+imaplib2
+email
+openai
+sqlite3
+nltk
+textblob
+pandas
